@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sushiku</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="gaya.css">
+    <link rel="stylesheet" href="dist/css/lightbox.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css" rel="stylesheet">
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark main-color">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <a class="navbar-brand me-auto" href="#">Sushiku</a>
+      <ul class="navbar-nav">
+        <li class="nav-item me-5">
+          <a class="nav-link" aria-current="page" href="ujian sts.html">Home</a>
+        </li>
+        <li class="nav-item me-5">
+          <a class="nav-link" href="produk.html">Produk</a>
+        </li>
+        <li class="nav-item me-5">
+          <a class="nav-link" href="promo.html">Promo</a>
+        </li>
+        <li class="nav-item me-5">
+          <a class="nav-link active" href="keranjangProduk.html"><i class="bi bi-cart"></i>Keranjang</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Tabel Keranjang -->
+ <div class="container-fluid py-5">
+  <div class="container">
+    <h2 class="text-center my-5 text-light">Keranjang Belanja</h2>
+    <div class="table-responsive">
+        <table class="table table-dark">
+    <tr>
+        <th>#</th>
+        <th>Pesanan</th>
+        <th>Harga</th>  
+        <th>Jumlah</th>  
+        <th>Total</th>
+    </tr>
+      <!-- 1 -->
+            <tr style="vertical-align: middle" >
+        <td>
+                <a href="california roll.jpg" 
+            data-lightbox="california roll" 
+            data-title="nasgor spesial">
+                <img src="california roll.jpg" 
+            width="100px" 
+            alt="california-roll" 
+            class="img-thumbnail d-sm-block d-none">
+            <label class="d-block d-sm-none">California Roll</label>
+            </a>
+        </td>
+        <td>California Roll</td>
+        <td>Rp 40.000</td>
+        <td>1</td>
+        <td>Rp 40.000</td>
+        </tr>
+        <!-- 2 -->
+        <tr style="vertical-align: middle" >
+        <td>
+                <a href="dragon roll.jpg" 
+            data-lightbox="dragon roll" 
+            data-title="dragon roll">
+                <img src="dragon roll.jpg" 
+            width="100px" 
+            alt="dragon-roll" 
+            class="img-thumbnail d-sm-block d-none">
+            <label class="d-block d-sm-none">Dragon Roll</label>
+            </a>
+        </td>
+        <td>Dragon Roll</td>
+        <td>Rp 40.000</td>
+        <td>3</td>
+        <td>Rp 120.000</td>
+        </tr>
+        <!-- 3 -->
+        <tr style="vertical-align: middle" >
+        <td>
+                <a href="kinbab.jpg" 
+            data-lightbox="kinbab" 
+            data-title="kinbab">
+                <img src="kinbab.jpg" 
+            width="100px"
+            alt="kinbab" 
+            class="img-thumbnail d-sm-block d-none">
+            <label class="d-block d-sm-none">Kimbab</label>
+            </a>
+        </td>
+        <td>Kimbab</td>
+        <td>Rp 22.000</td>
+        <td>2</td>
+        <td>Rp 24.000</td>
+        </tr>
+        <!-- 3 -->
+        <tr style="vertical-align: middle" >
+        <td>
+                <a href="musubi.jpg" 
+            data-lightbox="musubi" 
+            data-title="musubi">
+                <img src="musubi.jpg" 
+            width="100px" 
+            alt="musubi" 
+            class="img-thumbnail d-sm-block d-none">
+            <label class="d-block d-sm-none">Musubi</label>
+            </a>
+        </td>
+        <td>Musubi</td>
+        <td>Rp 12.000</td>
+        <td>2</td>
+        <td>Rp 24.000</td>
+        </tr>
+        <tr style="vertical-align: middle" >
+        <td>
+                <a href="matcha latte.jpg" 
+            data-lightbox="matcha latte" 
+            data-title="matcha latte">
+                <img src="matcha latte.jpg" 
+            width="100px" 
+            alt="matcha-latte" 
+            class="img-thumbnail d-sm-block d-none">
+            <label class="d-block d-sm-none">Matcha Latte</label>
+            </a>
+        </td>
+        <td>Matcha Latte
+        </td>
+        <td>Rp 27.000</td>
+        <td>4</td>
+        <td>Rp 108.000</td>
+        </tr>
+        <tr>
+        <th colspan="4">Total:</th>
+        <th>Rp 316.000</th>
+        </tr>
+        </table>
+
+        <button class="btn btn-warning bg-dark text-light checkout">Checkout</button>
+    </div>
+    </div>
+</div>
+
+<!-- SECTION FOOTER -->
+<div class="container-fluid py-5 footer">
+    <div class="container">
+
+       
+        <h5 class="text-center mb-3">Temui Kami</h5>
+
+        <div class="d-flex justify-content-center mb-5" style="gap: 70px">
+            <a href="https://facebook.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com/@username" target="_blank" class="social-icon">
+                <i class="bi bi-youtube"></i>
+            </a>
+        </div>
+
+        <!-- Subscribe -->
+        <h5 class="text-center mb-1">Berlangganan</h5>
+        <p class="text-center text-muted mb-3">Untuk mengetahui promo yang akan datang</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Ketikkan Email">
+                    <button class="btn btn-warning">Langganan</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+</div>
+
+<footer class="container-fluid py-4">
+    <div class="container">
+
+        <div class="row text-center text-md-start text-light">
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h5 class="fw-bold">Warkop Boska</h5>
+                <p class="text-muted small">nyaman, dan harga terjangkau untuk semua kalangan.</p>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0 ">
+                <h6 class="fw-bold mb-3 text-light">Navigasi</h6>
+                <ul class="list-unstyled text-light">
+                    <li ><a href="#home" class="text-muted text-decoration-none">Home</a></li>
+                    <li><a href="#promo" class="text-muted text-decoration-none">Promo</a></li>
+                    <li><a href="#ulasan" class="text-muted text-decoration-none">Ulasan</a></li>
+                    <li><a href="#reserve" class="text-muted text-decoration-none">Reservasi</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="fw-bold mb-3 ">Kontak</h6>
+                <ul class="list-unstyled text-muted small">
+                    <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Jl.Sakura No. 10, Mojokerto</li>
+                    <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+62 765 9012 4531</li>
+                    <li><i class="bi bi-envelope-fill me-2"></i>sushiku@email.com</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3">
+        <p class="text-center text-muted small mb-0">
+            &copy; sushiku. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox-plus-jquery.min.js"></script>
+<script src="bootstrap-5.0.0-dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/bootstrap.bundle.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox-plus-jquery.min.js"></script>
+<script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

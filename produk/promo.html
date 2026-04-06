@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Promo</title>
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+                integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+                crossorigin="anonymous"></script>
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css">
+            <script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox-plus-jquery.min.js"></script>
+            <link rel="stylesheet" href="stylepromo.css">
+        </head>
+
+        <body>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark main-color">
+                <div class="container-fluid">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <a class="navbar-brand me-auto" href="#">Sushiku</a>
+                        <ul class="navbar-nav">
+                            <li class="nav-item me-5">
+                                <a class="nav-link" aria-current="page" href="ujian sts.html">Home</a>
+                            </li>
+                            <li class="nav-item me-5">
+                                <a class="nav-link" href="produk.html">Product</a>
+                            </li>
+                            <li class="nav-item me-5">
+                                <a class="nav-link active" href="promo.html">Promo</a>
+                            </li>
+                            <li class="nav-item me-5">
+                                <a class="nav-link" href="keranjangProduk.html"><i class="bi bi-cart"></i>Keranjang</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="container-fluid banner align-items-center d-flex justify-content-center">
+                <div class="container">
+                    <h1 class="text-light text-center display-5 mb-3">welcome in my resto</h1>
+                    <h2 class="text-light text-center display-6 mb-4">temukan kegembiraan di sushi</h2>
+                    <div class="col-md-8 offset-md-2">
+                        <div class="input-group input-group-lg mt-5">
+                            <select class="form-select" id="inputGroupSelect04">
+                                <option selected>Pilih sushi</option>
+                                <option value="1">california roll</option>
+                                <option value="2">kimbab</option>
+                                <option value="3">dragon roll</option>
+                                <option value="4">musubi</option>
+                            </select>
+                            <div class="input-group-append">
+                                <button class="btn btn-lg btn-warning text-light" type="button">Telusuri</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-fluid py-5">
+                <div class="container">
+                    <div class="row justify-content-center mb-4">
+                        <div class="col-sm-4 col-md-3 col-lg-2 mb-2">
+                            <div class="btn btn-outline-warning w-100 fs-5 filter-btn active" data-target="SemuaPromo">Semua
+                                Promo</div>
+                        </div>
+                        <div class="col-sm-4 col-md-3 col-lg-2 mb-2">
+                            <div class="btn btn-outline-warning w-100 fs-5 filter-btn" data-target="PromoDiskon">Promo Diskon
+                            </div>
+                        </div>
+                        <div class="col-sm-4 col-md-3 col-lg-2 mb-2">
+                            <div class="btn btn-outline-warning w-100 fs-5 filter-btn" data-target="PromoBonus">Promo Bonus
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="SemuaPromo" class="promo-section">
+                <div class="row justify-content-center">
+                    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+                        <div class="card">
+                            <a href="california roll.jpg" data-lightbox="promo" data-title="california roll">
+                                <img src="california roll.jpg" alt="" class="card-img-top img-fluid img-thumbnail w-100"
+                                    style="height: 400px; object-fit: cover;">
+                            </a>
+                            <div class="card-body">
+                                <h5 class="card-title">California Roll</h5>
+                                <p class="card-text">sushi dengan nasi didalam dan dibungkus dengan nori.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+                        <div class="card">
+                            <a href="dragon roll.jpg" data-lightbox="promo" data-title="dragon roll">
+                                <img src="dragon roll.jpg" alt="" class="card-img-top img-fluid img-thumbnail w-100"
+                                    style="height: 400px; object-fit: cover;">
+                            </a>
+                            <div class="card-body">
+                                <h5 class="card-title">Dragon Roll</h5>
+                                <p class="card-text">Nasi yang dibalut dengan nori dan irisan alpukat di atasnya.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+                        <div class="card">
+                            <a href="kinbab.jpg" data-lightbox="promo" data-title="kinbab">
+                                <img src="kinbab.jpg" alt="" class="card-img-top img-fluid img-thumbnail w-100"
+                                    style="height: 400px; object-fit: cover;">
+                            </a>
+                            <div class="card-body">
+                                <h5 class="card-title">Kimbab</h5>
+                                <p class="card-text">Nasi yang dibalut dengan nori lalu dipotong-potong.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+                        <div class="card">
+                            <a href="musubi.jpg" data-lightbox="promo" data-title="musubi">
+                                <img src="musubi.jpg" alt="" class="card-img-top img-fluid img-thumbnail w-100"
+                                    style="height: 400px; object-fit: cover;">
+                            </a>
+                            <div class="card-body">
+                                <h5 class="card-title">Musubi</h5>
+                                <p class="card-text">Nasi yang dipadatkan lalu dibalut dengan nori.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+                        <div class="card">
+                            <a href="matcha latte.jpg" data-lightbox="promo" data-title="matcha latte">
+                                <img src="matcha latte.jpg" alt="" class="card-img-top img-fluid img-thumbnail w-100"
+                                    style="height: 400px; object-fit: cover;">
+                            </a>
+                            <div class="card-body">
+                                <h5 class="card-title">Matcha Latte</h5>
+                                <p class="card-text">Minuman bubuk teh hijau yang diberi sentuhan susu diatasnya.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+                        <div class="card">
+                            <a href="purple pink yakult.jpg" data-lightbox="promo" data-title="purple pink yakult">
+                                <img src="purple pink yakult.jpg" alt="" class="card-img-top img-fluid img-thumbnail w-100"
+                                    style="height: 400px; object-fit: cover;">
+                            </a>
+                            <div class="card-body">
+                                <h5 class="card-title">Purple Pink Yakult</h5>
+                                <p class="card-text">Minuman yakult yang diberi sirup setrawberry dan anggur.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+                        <div class="card">
+                            <a href="salmon nigiri.jpg" data-lightbox="promo" data-title="salmon nigiri">
+                                <img src="salmon nigiri.jpg" alt="" class="card-img-top img-fluid img-thumbnail w-100"
+                                    style="height: 400px; object-fit: cover;">
+                            </a>
+                            <div class="card-body">
+                                <h5 class="card-title">Salmon Nigiri</h5>
+                                <p class="card-text">Nasi yang diberi topping irisan ikan salmon mentah diatasnya.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+                        <div class="card">
+                            <a href="tuna sasimi.jpg" data-lightbox="promo" data-title="tuna sasimi">
+                                <img src="tuna sasimi.jpg" alt="" class="card-img-top img-fluid img-thumbnail w-100"
+                                    style="height: 400px; object-fit: cover;">
+                            </a>
+                            <div class="card-body">
+                                <h5 class="card-title">Tuna Sasimi</h5>
+                                <p class="card-text">Irisan daging tuna mentah yang disajikan tanpa nasi.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="PromoDiskon" class="promo-section" style="display: none;">
+                <div class="row justify-content-center">
+                    <div class="col-sm-6 col-lg-3 hovered-card mb-3">
+                        <div class="card">
+                            <a href="strawberry matcha latte.jpg" data-lightbox="promo" data-title="strawberry matcha latte">
+                                <img src="strawberry matcha latte.jpg" alt="" class="card-img-top img-fluid img-thumbnail w-100"
+                                    style="height: 400px; object-fit: cover;">
+                            </a>
+                            <div class="card-body">
+                                <h5 class="card-title">Strawberry Matcha Latte</h5>
+                                <p class="card-text">Minuman dengan sirup strawberry dibawah, susu ditengah, dan matcha diatas.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+            
+
+            <div class="container-fluid py-5 footer">
+                <div class="container">
+
+                
+                    <h5 class="text-center text-light mb-3">Ikuti Kami</h5>
+
+                    <div class="d-flex justify-content-center mb-5" style="gap: 70px">
+                        <a href="https://facebook.com/username" target="_blank" class="social-icon">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="https://instagram.com/username" target="_blank" class="social-icon">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="https://twitter.com/username" target="_blank" class="social-icon">
+                            <i class="bi bi-twitter-x"></i>
+                        </a>
+                        <a href="https://youtube.com/@username" target="_blank" class="social-icon">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                    </div>
+
+                    <!-- Subscribe -->
+                    <h5 class="text-center text-light mb-1">Subscribe</h5>
+                    <p class="text-center text-white mb-3">Supaya tidak ketinggalan Promo menarik!</p>
+
+                    <div class="row justify-content-center">
+                        <div class="col-md-6">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Ketikkan Email">
+                                <button class="btn btn-warning text-light">Subscribe</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <footer class="bg-dark text-light py-4">
+                <div class="container">
+
+                    <div class="row text-center text-md-start">
+
+                        <div class="col-md-4 mb-3 mb-md-0">
+                            <h5 class="fw-bold">Avalonian</h5>
+                            <p class="text-text-white small">Toko kue enak, nyaman, dan tentunya terbaik di kota Mojokerto.</p>
+                        </div>
+
+                        <div class="col-md-4 mb-3 mb-md-0">
+                            <h6 class="fw-bold mb-3">Navigasi</h6>
+                            <ul class="list-unstyled">
+                                <li><a href="Frontend-Bootstrap.html" class="text-white text-decoration-none">Home</a></li>
+                                <li><a href="Product.html" class="text-white text-decoration-none">Product</a></li>
+                                <li><a href="Promo.html" class="text-white text-decoration-none">Promo</a></li>
+                                <li><a href="Cart.html" class="text-white text-decoration-none">Cart</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <h6 class="fw-bold mb-3">Kontak</h6>
+                            <ul class="list-unstyled text-white small">
+                                <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Jl. Cancer No. 11, Mojokerto</li>
+                                <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+62 851 6763 0990</li>
+                                <li><i class="bi bi-envelope-fill me-2"></i>avalonian@email.com</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr class="border-secondary mt-4 mb-3">
+                    <p class="text-center text-white small mb-0">
+                        &copy; 2026 Avalonian. All Rights Reserved.
+                    </p>
+                </div>
+            </footer>
+
+            <script>
+                const filterBtns = document.querySelectorAll(".filter-btn");
+                const sections = ["SemuaPromo", "PromoDiskon", "PromoBonus"];
+
+                filterBtns.forEach(function (btn) {
+                    btn.addEventListener("click", function () {
+                        var target = btn.getAttribute("data-target");
+
+                        // reset tombol aktif
+                        filterBtns.forEach(function (b) {
+                            b.classList.remove("active");
+                        });
+                        btn.classList.add("active");
+
+                        // tampilkan section sesuai target
+                        sections.forEach(function (id) {
+                            var el = document.getElementById(id);
+
+                            if (id === target) {
+                                el.style.display = "block";
+
+                                // trigger animasi ulang
+                                el.classList.remove("promo-section");
+                                void el.offsetWidth;
+                                el.classList.add("promo-section");
+                            } else {
+                                el.style.display = "none";
+                            }
+                        });
+                    });
+                });
+            </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+            <script src="/dist/js/lightbox-plus-jquery.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+                crossorigin="anonymous"></script>
+        </body>
+    </html>
